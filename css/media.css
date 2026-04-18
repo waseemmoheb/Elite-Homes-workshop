@@ -1,0 +1,100 @@
+
+
+@media screen and (min-width: 576px) {
+
+
+
+
+}
+
+@media screen and (min-width: 768px) {
+
+
+
+
+
+}
+
+@media screen and (min-width: 992px) {
+
+
+}
+
+@media screen and (min-width: 1200px) {
+
+}
+
+@media screen and (min-width: 1400px) {
+
+.hero-inner form{
+    width: 75%;
+}
+.hero-inner h1{
+    font-size: 3.75rem;
+
+}
+.hero-inner p{
+  margin: auto;
+  width: 60%;
+
+}
+
+.hero-footer{
+  width: 75%;
+}
+
+.Properties-head span{
+  width: 50%;
+}
+.Properties-head h2{
+  font-size: 3.5rem;
+}
+
+.carousel-inner{
+  width: 75%;
+}
+
+.Testimonials-head span{
+  width: 50%;
+}
+.Testimonials-head h2{
+  font-size: 3.5rem;
+}
+
+.faq-head span{
+  width: 50%;
+}
+.faq-head h2{
+  font-size: 3.5rem;
+}
+
+.carousel-control-prev{
+  display: flex;
+}
+
+.carousel-control-prev:hover{
+  display: flex;
+}
+
+.carousel-control-next{
+  display: flex;
+}
+
+.carousel-control-next:hover{
+  display: flex;
+}
+
+
+.big-circle-right,
+.big-circle-left,
+.sml-circle-right,
+.sml-circle-left {
+display: block;
+}
+
+.footer-top{
+  flex-direction: row;
+}
+
+
+}
